@@ -105,6 +105,7 @@ border-radius:50px;
 color:white;
 font-size:18px;
 cursor:pointer;
+transition:.3s;
 }
 
 .boton:hover{
@@ -192,6 +193,7 @@ color:white;
 border:none;
 border-radius:10px;
 cursor:pointer;
+transition:.3s;
 }
 
 .card button:hover{
@@ -261,11 +263,15 @@ font-size:40px;
 font-size:18px;
 }
 
+.videos video{
+width:95%;
+}
+
 }
 
 </style>
-
 </head>
+
 <body>
 
 <nav>
@@ -274,6 +280,7 @@ font-size:18px;
 <a href="#universidades">Universidades</a>
 <a href="#videos">Videos</a>
 <a href="#galeria">Galería</a>
+<a href="#extra">Carreras</a>
 </nav>
 
 <section class="video-fondo" id="inicio">
@@ -307,8 +314,8 @@ categoría y ubicación.
 <div class="intro">
 Esta página web fue desarrollada con el propósito de reunir información
 sobre universidades del Estado de México. Aquí podrás encontrar datos
-generales sobre cada institución, así como contenido multimedia para
-facilitar la consulta de información educativa.
+generales sobre cada institución, carreras, ubicación y contenido multimedia
+para facilitar la consulta de información educativa.
 </div>
 
 <div class="estadisticas">
@@ -337,73 +344,73 @@ facilitar la consulta de información educativa.
 <div class="card">
 <h3>UAEMéx</h3>
 <p>Universidad pública reconocida a nivel nacional.</p>
-<button>Ver más</button>
+<button onclick="mostrarUAEM()">Ver más</button>
 </div>
 
 <div class="card">
 <h3>Universidad Autónoma Chapingo</h3>
 <p>Especializada en ciencias agrícolas.</p>
-<button>Ver más</button>
+<button onclick="mostrarChapingo()">Ver más</button>
 </div>
 
 <div class="card">
 <h3>TES Ecatepec</h3>
 <p>Oferta educativa en ingeniería y tecnología.</p>
-<button>Ver más</button>
+<button onclick="mostrarTESE()">Ver más</button>
 </div>
 
 <div class="card">
 <h3>UTN</h3>
 <p>Universidad Tecnológica de Nezahualcóyotl.</p>
-<button>Ver más</button>
+<button onclick="mostrarUTN()">Ver más</button>
 </div>
 
 <div class="card">
 <h3>UVM</h3>
 <p>Institución privada con múltiples carreras.</p>
-<button>Ver más</button>
+<button onclick="mostrarUVM()">Ver más</button>
 </div>
 
 <div class="card">
 <h3>Anáhuac</h3>
 <p>Programas académicos de prestigio.</p>
-<button>Ver más</button>
+<button onclick="mostrarAnahuac()">Ver más</button>
 </div>
 
 <div class="card">
 <h3>TecMilenio</h3>
 <p>Modelo educativo innovador.</p>
-<button>Ver más</button>
+<button onclick="mostrarTecmilenio()">Ver más</button>
 </div>
 
 <div class="card">
 <h3>ETAC</h3>
 <p>Licenciaturas y posgrados.</p>
-<button>Ver más</button>
+<button onclick="mostrarETAC()">Ver más</button>
 </div>
 
 <div class="card">
 <h3>Universidad Insurgentes</h3>
 <p>Formación profesional de calidad.</p>
-<button>Ver más</button>
+<button onclick="mostrarInsurgentes()">Ver más</button>
 </div>
 
 <div class="card">
 <h3>UTVT</h3>
 <p>Universidad Tecnológica del Valle de Toluca.</p>
-<button>Ver más</button>
+<button onclick="mostrarUTVT()">Ver más</button>
 </div>
 
 <div class="card">
 <h3>UMB</h3>
 <p>Universidad Mexiquense del Bicentenario.</p>
-<button>Ver más</button>
+<button onclick="mostrarUMB()">Ver más</button>
 </div>
 
 <div class="card">
 <h3>UTT</h3>
 <p>Universidad Tecnológica de Tecámac.</p>
-<button>Ver más</button>
+<button onclick="mostrarUTT()">Ver más</button>
 </div>
 
 </div>
@@ -425,20 +432,107 @@ facilitar la consulta de información educativa.
 <h2 class="titulo" id="galeria">Galería de Universidades</h2>
 
 <div class="galeria">
-
 <img src="img1.jpg" alt="">
 <img src="img2.jpg" alt="">
 <img src="img3.jpg" alt="">
 <img src="img4.jpg" alt="">
 <img src="img5.jpg" alt="">
+</div>
+
+<h2 class="titulo" id="extra">Carreras y Ubicación</h2>
+
+<div class="intro">
+
+<h3>Principales Carreras Universitarias</h3>
+
+<p>
+Ingeniería en Sistemas Computacionales,
+Ingeniería Industrial,
+Ingeniería Mecatrónica,
+Administración,
+Contaduría,
+Derecho,
+Arquitectura,
+Psicología,
+Mercadotecnia,
+Medicina,
+Diseño Gráfico,
+Negocios Internacionales y muchas más.
+</p>
+
+<br>
+
+<h3>Ubicación de las Universidades</h3>
+
+<p>
+Las universidades más importantes del Estado de México se encuentran en
+Toluca, Texcoco, Ecatepec, Nezahualcóyotl, Tecámac,
+Metepec y otros municipios destacados.
+</p>
+
+<a href="https://maps.google.com/?q=Universidad+Autonoma+del+Estado+de+Mexico+Toluca" target="_blank">
+<button class="boton">Ver UAEMéx en Google Maps</button>
+</a>
 
 </div>
 
 <footer>
 <h2>Universidades del Estado de México</h2>
 <br>
-<p>Proyecto Escolar 2025</p>
+<p>Proyecto Escolar 2026</p>
 </footer>
+
+<script>
+
+function mostrarUAEM(){
+alert("UAEMéx\n\nUbicación: Toluca, Estado de México.\n\nCarreras:\n• Medicina\n• Derecho\n• Arquitectura\n• Ingeniería\n• Psicología");
+}
+
+function mostrarChapingo(){
+alert("Universidad Autónoma Chapingo\n\nUbicación: Texcoco, Estado de México.\n\nEspecializada en:\n• Agronomía\n• Recursos Naturales\n• Desarrollo Rural");
+}
+
+function mostrarTESE(){
+alert("TES Ecatepec\n\nUbicación: Ecatepec.\n\nCarreras:\n• Sistemas Computacionales\n• Mecatrónica\n• Ingeniería Industrial");
+}
+
+function mostrarUTN(){
+alert("UTN\n\nUbicación: Nezahualcóyotl.\n\nOferta educativa tecnológica y administrativa.");
+}
+
+function mostrarUVM(){
+alert("UVM\n\nCarreras en:\n• Salud\n• Negocios\n• Ingeniería\n• Ciencias Sociales");
+}
+
+function mostrarAnahuac(){
+alert("Universidad Anáhuac\n\nProgramas académicos de prestigio nacional e internacional.");
+}
+
+function mostrarTecmilenio(){
+alert("TecMilenio\n\nModelo educativo basado en competencias y bienestar integral.");
+}
+
+function mostrarETAC(){
+alert("ETAC\n\nLicenciaturas, ingenierías y programas de posgrado.");
+}
+
+function mostrarInsurgentes(){
+alert("Universidad Insurgentes\n\nFormación profesional en diversas áreas académicas.");
+}
+
+function mostrarUTVT(){
+alert("UTVT\n\nUbicación: Valle de Toluca.\n\nCarreras tecnológicas e ingenierías.");
+}
+
+function mostrarUMB(){
+alert("UMB\n\nUniversidad Mexiquense del Bicentenario.\n\nPresencia en varios municipios del Estado de México.");
+}
+
+function mostrarUTT(){
+alert("UTT\n\nUbicación: Tecámac.\n\nOferta educativa tecnológica y de ingeniería.");
+}
+
+</script>
 
 </body>
 </html>
