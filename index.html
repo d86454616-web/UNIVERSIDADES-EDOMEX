@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Universidades del Estado de México</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+/* VIDEO DE FONDO */
+
+.video-fondo{
+position:relative;
+height:100vh;
+overflow:hidden;
+}
+
+.video-fondo video{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.capa{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.65);
+}
+
+/* MENU */
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+background:rgba(0,0,0,.3);
+backdrop-filter:blur(10px);
+padding:20px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:20px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00ffff;
+}
+
+/* PORTADA */
+
+.portada{
+position:relative;
+z-index:2;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.portada h1{
+font-size:65px;
+text-shadow:0 0 20px cyan;
+}
+
+.portada p{
+font-size:22px;
+max-width:800px;
+margin-top:20px;
+}
+
+.boton{
+margin-top:30px;
+padding:15px 35px;
+background:linear-gradient(45deg,#8b5cf6,#06b6d4);
+border:none;
+border-radius:50px;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+.boton:hover{
+transform:scale(1.05);
+}
+
+/* TITULOS */
+
+.titulo{
+text-align:center;
+font-size:45px;
+margin:50px 0;
+color:#00ffff;
+}
+
+/* INTRODUCCION */
+
+.intro{
+width:90%;
+margin:auto;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+padding:30px;
+border-radius:20px;
+text-align:center;
+line-height:1.8;
+}
+
+/* ESTADISTICAS */
+
+.estadisticas{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin:50px;
+}
+
+.dato{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+padding:25px;
+width:250px;
+text-align:center;
+border-radius:20px;
+}
+
+.dato h2{
+font-size:45px;
+color:#00ffff;
+}
+
+/* TARJETAS */
+
+.contenedor{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+padding:40px;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+border-radius:20px;
+padding:25px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px cyan;
+}
+
+.card h3{
+color:#00ffff;
+margin-bottom:10px;
+}
+
+.card button{
+margin-top:15px;
+padding:10px 20px;
+background:#8b5cf6;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+.card button:hover{
+background:#06b6d4;
+}
+
+/* VIDEOS */
+
+.videos{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+padding:30px;
+}
+
+.videos video{
+width:450px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(0,255,255,.5);
+}
+
+/* GALERIA */
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.galeria img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.galeria img:hover{
+transform:scale(1.08);
+box-shadow:0 0 20px cyan;
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+footer p{
+color:#ccc;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.portada h1{
+font-size:40px;
+}
+
+.portada p{
+font-size:18px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#info">Información</a>
+<a href="#universidades">Universidades</a>
+<a href="#videos">Videos</a>
+<a href="#galeria">Galería</a>
+</nav>
+
+<section class="video-fondo" id="inicio">
+
+<video autoplay muted loop>
+<source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="capa"></div>
+
+<div class="portada">
+
+<h1>Universidades del Estado de México</h1>
+
+<p>
+Explora las principales instituciones educativas,
+sus programas académicos, requisitos de admisión,
+categoría y ubicación.
+</p>
+
+<a href="#universidades">
+<button class="boton">Explorar Universidades</button>
+</a>
+
+</div>
+
+</section>
+
+<h2 class="titulo" id="info">Acerca del Proyecto</h2>
+
+<div class="intro">
+Esta página web fue desarrollada con el propósito de reunir información
+sobre universidades del Estado de México. Aquí podrás encontrar datos
+generales sobre cada institución, así como contenido multimedia para
+facilitar la consulta de información educativa.
+</div>
+
+<div class="estadisticas">
+
+<div class="dato">
+<h2>12</h2>
+<p>Universidades</p>
+</div>
+
+<div class="dato">
+<h2>200+</h2>
+<p>Carreras</p>
+</div>
+
+<div class="dato">
+<h2>100%</h2>
+<p>Información Académica</p>
+</div>
+
+</div>
+
+<h2 class="titulo" id="universidades">Universidades Destacadas</h2>
+
+<div class="contenedor">
+
+<div class="card">
+<h3>UAEMéx</h3>
+<p>Universidad pública reconocida a nivel nacional.</p>
+<button>Ver más</button>
+</div>
+
+<div class="card">
+<h3>Universidad Autónoma Chapingo</h3>
+<p>Especializada en ciencias agrícolas.</p>
+<button>Ver más</button>
+</div>
+
+<div class="card">
+<h3>TES Ecatepec</h3>
+<p>Oferta educativa en ingeniería y tecnología.</p>
+<button>Ver más</button>
+</div>
+
+<div class="card">
+<h3>UTN</h3>
+<p>Universidad Tecnológica de Nezahualcóyotl.</p>
+<button>Ver más</button>
+</div>
+
+<div class="card">
+<h3>UVM</h3>
+<p>Institución privada con múltiples carreras.</p>
+<button>Ver más</button>
+</div>
+
+<div class="card">
+<h3>Anáhuac</h3>
+<p>Programas académicos de prestigio.</p>
+<button>Ver más</button>
+</div>
+
+<div class="card">
+<h3>TecMilenio</h3>
+<p>Modelo educativo innovador.</p>
+<button>Ver más</button>
+</div>
+
+<div class="card">
+<h3>ETAC</h3>
+<p>Licenciaturas y posgrados.</p>
+<button>Ver más</button>
+</div>
+
+<div class="card">
+<h3>Universidad Insurgentes</h3>
+<p>Formación profesional de calidad.</p>
+<button>Ver más</button>
+</div>
+
+<div class="card">
+<h3>UTVT</h3>
+<p>Universidad Tecnológica del Valle de Toluca.</p>
+<button>Ver más</button>
+</div>
+
+<div class="card">
+<h3>UMB</h3>
+<p>Universidad Mexiquense del Bicentenario.</p>
+<button>Ver más</button>
+</div>
+
+<div class="card">
+<h3>UTT</h3>
+<p>Universidad Tecnológica de Tecámac.</p>
+<button>Ver más</button>
+</div>
+
+</div>
+
+<h2 class="titulo" id="videos">Videos Informativos</h2>
+
+<div class="videos">
+
+<video controls>
+<source src="video1.mp4" type="video/mp4">
+</video>
+
+<video controls>
+<source src="video2.mp4" type="video/mp4">
+</video>
+
+</div>
+
+<h2 class="titulo" id="galeria">Galería de Universidades</h2>
+
+<div class="galeria">
+
+<img src="img1.jpg" alt="">
+<img src="img2.jpg" alt="">
+<img src="img3.jpg" alt="">
+<img src="img4.jpg" alt="">
+<img src="img5.jpg" alt="">
+
+</div>
+
+<footer>
+<h2>Universidades del Estado de México</h2>
+<br>
+<p>Proyecto Escolar 2025</p>
+</footer>
+
+</body>
+</html>
